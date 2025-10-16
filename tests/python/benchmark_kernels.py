@@ -52,7 +52,7 @@ def measure_efficiency(dt, n, method_name, method, verbose=False, torch_compile=
 if __name__ == "__main__":
     print("Benchmarking the kernels...")
 
-    verbose = False
+    verbose = True
     torch_compile = True
 
     for mod in [

@@ -27,6 +27,7 @@ cuda_flags = [
     '-Xnvlink=--verbose',
     '-Xptxas=--verbose',
     '-Xptxas=--warn-on-spills',
+    '-Wno-narrowing',
     f'-I{thunderkittens_root}/include',
     f'-I{thunderkittens_root}/prototype',
     f'-I{python_include}',
@@ -36,7 +37,7 @@ cpp_flags = [
     '-std=c++20',
     '-O3'
 ]
-
+print("Target is " + target)
 if target == '4090':
     cuda_flags.append('-DKITTENS_4090')
     cuda_flags.append('-arch=sm_89')

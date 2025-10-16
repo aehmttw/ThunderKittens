@@ -54,7 +54,7 @@ class pytorch_attention(torch.nn.Module):
         return y
 
 def attention_test(dt, b, h, n, dv, causal, is_forwards, method_str, num_iters=10, verbose=True, torch_compile=False, **kwargs):
-    
+    print("Verbose = " + str(verbose))
     pytorch_method = pytorch_attention()
     if torch_compile and method_str == "pytorch":
         try:
